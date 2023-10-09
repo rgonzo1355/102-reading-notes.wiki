@@ -37,3 +37,9 @@ Digital Forensics
 
 References:
 https://chat.openai.com/share/16b11147-5f14-4340-b95a-fcb4d3428bb1
+
+Why this topic matters as it relates to what you are studying in this module.
+These topics are related to basic IT safety, it is imperative to understand that actions of failed there of can lead to the compromise of the computers or systems that we will be handling.
+Summarize and explain this topic via an analogy from your previous work or home experience.
+In the past I have worked with computers and safety is very important. For me it is critical to learn why and how hardware and software can be compromised.
+
