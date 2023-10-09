@@ -1,4 +1,4 @@
-How is a hardware hack different than a software hack?
+### How is a hardware hack different than a software hack?
 
 What are the two ways for spies to alter a computer's hardware?
 
