@@ -77,4 +77,5 @@ Think of The CPU as the brain, RAM as the helper, storage as the storage room, a
 ### References:
 https://www.newegg.com/insider/how-to-choose-a-motherboard/
 https://chat.openai.com/share/25678717-bb07-447f-9de3-ca8959d532c0
+https://github.com/rgonzo1355/102-reading-notes.wiki.git
 
