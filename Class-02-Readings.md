@@ -8,7 +8,6 @@ Will allow you to run multiple applications simultaneously. The ideal use will b
 ### Higher Clock Speed:
 Single-threaded Performance and Responsiveness Tasks that rely on a single thread of execution, like some gaming, web browsing, and office applications, benefit from higher clock speeds since they execute faster on a single core and tasks requiring immediate responsiveness.
 
-
 ### What details are you looking for when finding a motherboard which fits your processor?
 A motherboard is a printed circuit board where all of the components communicate. It would be best to consider your needs for today and tomorrow to plan for future upgrades. To be more specific, you would want to consider the following:
 CPU Socket Compatibility: 
