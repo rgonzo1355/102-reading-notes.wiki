@@ -12,3 +12,4 @@ The Master Boot Record, or MBR, is a crucial data structure positioned at the be
 
 ### References:
 https://chat.openai.com/share/fa0ce937-2024-42a3-8f4f-ff533c13af36
+https://www.learncomputerscienceonline.com/bios/
