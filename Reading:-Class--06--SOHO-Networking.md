@@ -44,3 +44,7 @@ The Linksys WRT54GL router doesn't need any changes to follow new rules from the
 Linksys used to update their router's software to make them safer and better. However, how often they did this and for how long depended on the router's model and age.
 Older models like the WRT54GL might get updates less often or not get any, especially if they're legacy. Linksys usually focuses more on their newer routers.
 To know the current situation for the WRT54GL, you can visit Linksys' official website or look at the support page for this model. You can also reach out to Linksys customer support for the latest updates if you like. Things may have changed since 2021.
+
+### References: 
+https://chat.openai.com/share/06b78bd9-1519-4f4a-a3ad-e55c90921c4e
+https://arstechnica.com/information-technology/2016/05/linksys-wrt-routers-wont-block-open-source-firmware-despite-fcc-rules/
