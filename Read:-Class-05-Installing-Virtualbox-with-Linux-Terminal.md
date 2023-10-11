@@ -6,7 +6,7 @@ Readings: Installing Virtualbox with Linux Terminal
 Below you will find some reading materials and videos that support today’s topic and the upcoming lecture.
 Reading
 [Linux command line for beginner](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview): Read parts 1-3. The rest is a how-to guide; skim as time allows.
-[Ubuntu TUtorials](https://ubuntu.com/tutorials/command-line-for-beginners#3-opening-a-terminal)
+[Ubuntu Tutorials](https://ubuntu.com/tutorials/command-line-for-beginners#3-opening-a-terminal)
 
 ### Explain the terms “shell,” “terminal,” “cli,” and “command prompt.” Why are these still used today when we have graphical interfaces?
 -1 Shell-A shell is a program that serves as a user interface to interact with the operating system through text-based or graphical commands. Common Unix-like shells are Bash, Zsh, and C shell, while Windows uses CMD and PowerShell as command shells. 
