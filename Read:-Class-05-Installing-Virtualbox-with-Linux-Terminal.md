@@ -67,8 +67,34 @@ Command for moving: `move`
 Example: `move file.txt C:\Destination\Directory`
 
 ### What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
+# Relative Paths vs. Absolute Paths
+
+Relative paths and absolute paths are used to specify the location of files and directories in a file system. They are important in various computing tasks, including using command-line interfaces and writing code.
+
+## Relative Paths
+
+Relative paths describe the location of a file or directory relative to your current working directory. They start from where you are right now.
+
+- They don't begin with a root directory marker (e.g., / on Unix or drive letters like C:\ on Windows).
+- Instead, they use references like ".." to move up one directory level and directory or file names to move down from your current position.
+
+### Examples:
+- `./file.txt`: This means the file.txt is in your current directory.
+- `../parent-directory/file.txt`: It goes up one directory level, then into the "parent-directory" to find file.txt.
+- `../../grandparent-directory/file.txt`: It moves up two directory levels and into the "grandparent-directory" to locate file.txt.
+
+## Absolute Paths
+Absolute paths provide the complete path from the root directory of the file system to the target file or directory. They offer an unambiguous way to locate a file or directory, regardless of your current working directory.
+
+- Absolute paths typically start with a root directory marker, like "/" on Unix or a drive letter and ":" on Windows (e.g., C:\).
+- They give a full and fixed reference to a location in the file system.
+
+### Examples:
+- `/home/user/documents/file.txt` (Unix-like): This is an absolute path starting from the root directory, specifying the full path to file.txt.
+- `C:\Users\User\Documents\file.txt` (Windows): This is an absolute path on a Windows system, starting from the C:\ drive.
 
 ### Explain what Linux is, using anything except English.
+Linux es un sistema operativo de código abierto basado en el núcleo Linux. Se utiliza ampliamente en todo el mundo para una variedad de aplicaciones, incluidos servidores, sistemas integrados y computadoras personales. Se le conoce por su estabilidad, seguridad y flexibilidad. Ofrece una amplia variedad de distribuciones, cada una adaptada a necesidades específicas. Linux cuenta con el respaldo de una amplia comunidad de desarrolladores y usuarios que contribuyen a su continuo desarrollo. Además, Linux es un sistema operativo versátil que se puede personalizar para satisfacer las necesidades individuales de los usuarios.
 
 References;
 https://chat.openai.com/share/99c24b88-cc96-4e85-8ffd-d275e41f3c3e
