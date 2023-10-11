@@ -14,48 +14,6 @@ https://ubuntu.com/tutorials/command-line-for-beginners#3-opening-a-terminal
 -4 Command Prompt" is a term often associated with Microsoft Windows operating systems. It refers to the Windows command-line interface where users can execute commands and access various system utilities and tools. Command Prompt is a specific instance of a shell used on Windows systems.
 
 ### What are the commands to change directories, list the file’s contents and rename/move files?
-1-Shell:
-Changing Directories:
-Unix-like Systems (e.g., Linux, macOS):
-Command: cd
-Example: cd /path/to/directory will change to the specified directory.
-Windows (PowerShell):
-Command: cd or Set-Location
-Example: cd C:\Path\To\Directory or Set-Location -Path C:\Path\To\Directory.
-Listing File Contents:
-Unix-like Systems (e.g., Linux, macOS):
-Command: ls
-Example: ls will list the files and directories in the current directory.
-Windows (PowerShell):
-Command: Get-ChildItem or gci
-Example: Get-ChildItem or gci will list the files and directories in the current directory.
-Renaming/Moving Files:
-Unix-like Systems (e.g., Linux, macOS):
-Command: mv
-Example: mv oldfile.txt newfile.txt will rename oldfile.txt to newfile.txt.
-Windows (PowerShell):
-Command: Rename-Item or Move-Item
-Example for renaming: Rename-Item -Path oldfile.txt -NewName newfile.txt
-Example for moving: Move-Item -Path file.txt -Destination C:\Destination\Directory
-2 Terminal:
-A terminal is a hardware device or software program that allows users to interact with a computer's shell. It provides a text-based interface for running shell commands. The commands for changing directories, listing file contents, and renaming/moving files are the same as those in the shell.
-3 CLI (Command Line Interface):
-A CLI is a text-based user interface for interacting with a computer or software. It includes the use of commands to perform various tasks. The commands for changing directories, listing file contents, and renaming/moving files are the same as those in the shell.
-4 Command Prompt:
-The command prompt is a specific CLI provided by Microsoft Windows. Here's how to perform common tasks in the Windows Command Prompt:
-Changing Directories:
-Command: cd
-Example: cd C:\Path\To\Directory to change to the specified directory.
-Listing File Contents:
-Command: dir
-Example: dir will list the files and directories in the current directory.
-Renaming/Moving Files:
-Command for renaming: ren
-Example: ren oldfile.txt newfile.txt
-Command for moving: move
-Example: move file.txt C:\Destination\Directory
-
-
 # Shell
 ## Changing Directories
 ### Unix-like Systems (e.g., Linux, macOS)
