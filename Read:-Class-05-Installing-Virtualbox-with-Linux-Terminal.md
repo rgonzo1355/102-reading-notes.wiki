@@ -98,3 +98,5 @@ Linux es un sistema operativo de código abierto basado en el núcleo Linux. Se 
 
 References;
 https://chat.openai.com/share/99c24b88-cc96-4e85-8ffd-d275e41f3c3e
+https://ubuntu.com/tutorials/command-line-for-beginners#3-opening-a-terminal
+
