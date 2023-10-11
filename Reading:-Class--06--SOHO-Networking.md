@@ -1,0 +1,32 @@
+
+Below you will find reading materials and videos that support today’s topic and the upcoming lecture.
+
+Reading
+Fascinating history: What one home router can do - [The WRT54GL](https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/)
+
+
+### What makes the Linksys WRT54GL famous?
+The WRT54GL was famous for its customization ability and ran open-source firmware. However, there have been several other Linkey products with more capability. Linksys WRT routers, like the WRT1900AC and others, have found a way to follow the FCC's new Wi-Fi router rules without blocking open-source software. The FCC made these rules to prevent problems with other devices and ensure people don't mess with their routers in ways that cause issues.
+
+### Given its age, why do people continue to buy the Linksys WRT54GL?
+The WRT router continues to be popular because of its Reliability, Open Source FIRmware Support, Affordability, Simplicity, Legacy Compatibility, Small Business Use, and Customization with online support.
+
+### What does the “WRT54GL” stand for in the name?
+In the name "WRT54GL," the components of the name stand for the following:
+WRT: This stands for "Wireless RouTer," indicating that the device is a wireless router.
+54: This typically refers to the router's Wi-Fi standard. In this case, it indicates support for the 802.11g Wi-Fi standard, which was common at the time of the router's release.
+L: The "L" in "WRT54GL" stands for "Linux." It signifies that the router runs on a Linux-based operating system. This is a notable feature because it allows for custom firmware, like DD-WRT or Tomato, to be installed, giving users more advanced control and features over their router.
+In summary, "WRT54GL" stands for "Wireless RouTer 802.11g Linux." It denotes a wireless router that supports the 802.11g Wi-Fi standard and runs on a Linux-based operating system known for its open-source and customizable nature.
+
+### What did Linksys sell before routers?
+
+### When did Linksys preview their first consumer router?
+
+### Who suggested to name it a “router”?
+
+
+#### What happened when Cisco replaced the Linux-based firmware with the VxWorks platform?
+
+#### Why doesn’t the WRT54GL model need to be modified to abide by the new FCC rules?
+
+#### Does the WRT54GL model still get updates from Linksys?
