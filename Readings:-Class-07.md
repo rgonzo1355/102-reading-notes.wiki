@@ -1,3 +1,5 @@
+Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.
+
 [### SSH Protocol](https://www.ssh.com/ssh/protocol/)
 ### What is the Secure Shell (SSH) Protocol?
 
