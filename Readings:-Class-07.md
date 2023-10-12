@@ -14,5 +14,4 @@ What is SFTP?
 
 ### What is RDP?
 
-### 
-What is the RDP port number?
+### What is the RDP port number?
