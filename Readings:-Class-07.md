@@ -8,7 +8,7 @@
 ### How is the data kept safe when transmitted between the SSH client and server?
 What is SFTP?
 
-### [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
+[### What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
 
 ### What is Windows Remote Desktop Connection?
 
