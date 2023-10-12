@@ -1,4 +1,4 @@
-### This topic relates to my field of study, IT, as it is a critical part of helping clients.
+### This topic relates to my field of study, IT, as it is critical to helping clients.
 
 ### SSH Protocol (https://www.ssh.com/ssh/protocol/)
 
@@ -95,10 +95,14 @@ Both the client and server verify each other's identity. The client checks the s
 SSH continues to evolve with advances in cryptographic algorithms and practices. New encryption methods or authentication mechanisms can be adopted to enhance the security of SSH connections.
 By combining encryption, message authentication, strong key exchange methods, and proper authentication, SSH ensures that data remains confidential and tamper-resistant during transmission over potentially untrusted networks. This makes SSH a reliable and secure remote communication and data transfer protocol.
 
-[### What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
-
 ### What is Windows Remote Desktop Connection (RDP)?
 Windows Remote Desktop, or RDP, is a tool in Windows that lets you control another Windows computer from your computer. It's like you're using that computer, but you're far away. You can run programs, copy files, and change settings. It's handy for fixing issues, getting tech help, managing a computer from a distance, or using your work computer from home.
 
 ### What is the RDP port number?
 The default port number for Remote Desktop Protocol (RDP) in Windows is 3389. This is the port that Windows systems use to listen for incoming RDP connections by default.
+
+References:
+[### What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
+https://chat.openai.com/share/e74ba814-b730-4181-96a4-36dbb642b8d7
+https://www.ssh.com/academy/ssh/protocol
+https://www.comparitech.com/net-admin/what-is-rdp/
